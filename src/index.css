@@ -1,0 +1,52 @@
+:root {
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --border: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.app-wrapper { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+.app-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-bottom: 20px; border-bottom: 2px solid var(--border); margin-bottom: 30px;
+}
+
+.logo h1 { margin: 0; display: inline-block; }
+.badge { background: var(--primary); color: white; padding: 2px 8px; border-radius: 12px; font-size: 12px; margin-left: 10px; vertical-align: super; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.card, .history-card { background: var(--surface); padding: 20px; border-radius: 8px; border: 1px solid var(--border); box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+
+.status { padding: 4px 8px; border-radius: 4px; font-size: 14px; font-weight: 500; }
+.status.sprawny, .status.zatwierdzona { background: #dcfce7; color: #166534; }
+.status.w_naprawie, .status.odrzucona { background: #fee2e2; color: #991b1b; }
+.status.oczekujaca { background: #fef3c7; color: #92400e; }
+
+button { padding: 8px 16px; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; transition: opacity 0.2s; }
+button:hover { opacity: 0.9; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-success { background: var(--success); color: white; margin-right: 8px; }
+.btn-danger { background: var(--danger); color: white; }
+
+.data-table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.data-table th, .data-table td { padding: 12px 15px; text-align: left; border-bottom: 1px solid var(--border); }
+.data-table th { background: #f1f5f9; font-weight: 600; }
+
+.date-inputs { display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; margin-top: 15px; }
+.date-inputs input, select { padding: 8px; border: 1px solid var(--border); border-radius: 4px; }
+.history-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 20px; }
+.history-list { padding-left: 20px; margin-top: 10px; }
+.history-list li { margin-bottom: 10px; font-size: 14px; }
+.reason { color: var(--danger); font-style: italic; }
+.error-text { color: var(--danger); font-weight: 600; margin-top: 15px; }
