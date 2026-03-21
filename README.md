@@ -11,7 +11,7 @@ Projekt został zbudowany z naciskiem na poprawne procesy biznesowe (walidacja k
 * **Frontend:** React.js (Vite)
 * **Backend:** Node.js, Express.js
 * **Baza danych:** SQLite (`better-sqlite3` - relacyjna, lokalna baza danych)
-* **Styling:** Czysty CSS (zaprojektowany z myślą o responsywności i unikaniu "grid blowout")
+* **Styling:** CSS
 
 ---
 
@@ -33,7 +33,7 @@ npm install
 ### Krok 2: Uruchomienie Serwera (Backend + Baza danych)
 
 W tym samym terminalu uruchom serwer Node.js.
-Przy pierwszym uruchomieniu serwer automatycznie utworzy plik bazy `database.sqlite` i wypełni go przykładowymi danymi (seeding).
+Przy pierwszym uruchomieniu serwer automatycznie utworzy plik bazy `database.sqlite` i wypełni go przykładowymi danymi
 
 ```bash
 node server.js

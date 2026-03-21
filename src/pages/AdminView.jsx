@@ -8,8 +8,8 @@ export default function AdminView({ equipments, reservations, onStatusChange, on
   const [newEqDesc, setNewEqDesc] = useState('');
   
   // Zarządzanie stanem interfejsu użytkownika (modal i panele akcji)
-  const [modalEqId, setModalEqId] = useState(null); // Identyfikator sprzętu aktywnego w oknie modalnym
-  const [actionResId, setActionResId] = useState(null); // Identyfikator rezerwacji z rozwiniętym panelem akcji
+  const [modalEqId, setModalEqId] = useState(null);
+  const [actionResId, setActionResId] = useState(null);
 
   // Agregacja wniosków oczekujących na decyzję
   const pendingReservations = reservations.filter(res => res.status === 'OCZEKUJACA');
